@@ -41,10 +41,10 @@
   "homepage": "https://amphiluke.github.io/potprox/",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@rollup/plugin-terser": "^1.0.2",
-    "@stylistic/eslint-plugin": "^5.10.0",
-    "eslint": "^10.13.0",
-    "globals": "^17.13.0",
-    "rollup": "^4.66.0"
+    "@rollup/plugin-terser": "^1.1.0",
+    "@stylistic/eslint-plugin": "^6.1.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "rollup": "^4.71.0"
   }
 }
